@@ -1,16 +1,14 @@
-var builder = WebApplication.CreateBuilder(args);
 
+using YourProject.Data;
+using YourProject.Endpoints;
+
+var builder = WebApplication.CreateBuilder(args);
 var port = Environment.GetEnvironmentVariable("PORT") ?? "5000";
 
 builder.WebHost.ConfigureKestrel(options =>
 {
     options.ListenAnyIP(Int32.Parse(port));
 });
-
-using YourProject.Data;
-using YourProject.Endpoints;
-
-var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -30,4 +28,3 @@ app.MapUserEndpoints(data);
 app.MapCategoryEndpoints(data);
 
 app.Run();
-
