@@ -1,0 +1,36 @@
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\appsettings.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).staticwebassets.endpoints.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).exe
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).deps.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).runtimeconfig.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\MiA (4.1).pdb
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).AssemblyInfoInputs.cache
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).AssemblyInfo.cs
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).csproj.CoreCompileInputs.cache
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).MvcApplicationPartsAssemblyInfo.cache
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\scopedcss\bundle\MiA (4.1).styles.css
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets\msbuild.MiA (4.1).Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets\msbuild.MiA (4.1).Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets\msbuild.build.MiA (4.1).props
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MiA (4.1).props
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MiA (4.1).props
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\refint\MiA (4.1).dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).pdb
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).genruntimeconfig.cache
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\ref\MiA (4.1).dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).csproj.AssemblyReference.cache
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).MvcApplicationPartsAssemblyInfo.cs
+C:\Users\zahar\Desktop\Флешка\MiA\MiA (4.1)\MiA (4.1)\obj\Debug\net8.0\MiA (4.1).csproj.Up2Date

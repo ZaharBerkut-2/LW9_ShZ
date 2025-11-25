@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiA (4.1)", "MiA (4.1)\MiA (4.1).csproj", "{BF3A8C46-E8D7-49A2-9FE0-8E8B488BFB0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF3A8C46-E8D7-49A2-9FE0-8E8B488BFB0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF3A8C46-E8D7-49A2-9FE0-8E8B488BFB0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF3A8C46-E8D7-49A2-9FE0-8E8B488BFB0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF3A8C46-E8D7-49A2-9FE0-8E8B488BFB0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {414AFA63-C14F-4331-ABAB-3549BC9D7826}
+	EndGlobalSection
+EndGlobal
